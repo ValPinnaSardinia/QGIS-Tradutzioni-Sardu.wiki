@@ -1,6 +1,6 @@
-# **Unu printzipiu e pagu arrègulas. **
+# Unu cumbincimentu e pagu règulas
 
-Su printzìpiu est ca sa limba sarda est sceti una. Est berus chi tenet meda variantis dialetales e centumila maneras de pronuntziai sa pròpria paràula. Su chi sèrbidi immoi est torrai a fueddai, ligi e iscriri in sardu. E imperai su sardu prus chi podemus.
+Su cumbincimentu est ca sa limba sarda est sceti una. Est berus chi tenet meda variantis dialetales e centumila maneras de pronuntziai sa matessi paràula. Ma su chi sèrbidi immoi est torrai a fueddai, ligi e iscriri in sardu. E imperai su sardu prus chi podemus. Puru candu semus imperandi QGIS. 
 
 
 ****
