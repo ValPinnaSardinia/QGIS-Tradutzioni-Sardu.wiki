@@ -24,11 +24,11 @@ Custu poita in sardu tenemus siat pillu, mannu, passit, carru, Medda, chi pilu, 
 
 - Acentos. Meda paraulas in sardu tenint unu acentu tònicu (es. làcana, paràula) o fònicu. Po cantu possìbili impera s'acentu. Meda fueddus in su glossàriu funt giai cun s'acentu.
 
-- Is artìculos si iscrient semper cun sa matessi forma: sing. SU, SA; pl. SOS, SAS, IS; ind. UNU, UNA
+- Sos artìculos si iscrient semper cun sa matessi forma: sing. SU, SA; pl. SOS, SAS, IS; ind. UNU, UNA
 
-- Sa Z podet èssere sonora o surda e non s'addòpiat mai. Z sonora si iscriet Z (es. romanzu, zeta). Sa Z surda si iscriet TZ (es. atzioni, tzilleri, pratza, tradutzioni, impostat
+- Sa Z podet èssere sonora o surda e non s'addòpiat mai. Z sonora si iscriet Z (es. romanzu, zeta). Sa Z surda si iscriet TZ (es. atzioni, tzilleri, pratza, tradutzioni, impostatzioni)
 
-- Sa vocale paragògica. In su sardu chistionadu meda variantis imperant sa vocale paragògica in acabbu de sa paràula. Custa vocale non s'iscriet mai. 
+- Sa vocale paragògica. In su sardu chistionadu meda variantis imperant sa vocale paragògica in acabu de sa paràula. Custa vocale non s'iscriet mai. 
 	Es. Issu esti/este -&gt; Issu est, 
 	
 
